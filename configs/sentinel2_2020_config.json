@@ -1,0 +1,15 @@
+{
+  "year": 2020,
+  "collection": "sentinel-2-l2a",
+  "stac_api": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+  "country_bbox": [-118.6, 14.0, -86.5, 32.8],
+  "datetime": "2020-01-01/2020-12-31",
+  "max_cloud_cover": 30,
+  "bands_10m": ["B02", "B03", "B04", "B08"],
+  "bands_20m": ["B05", "B06", "B07", "B8A", "B11", "B12", "SCL"],
+  "recommended_embedding_bands": ["B02", "B03", "B04", "B08", "B11", "B12"],
+  "dry_season_months": [1, 2, 3, 4, 11, 12],
+  "rainy_season_months": [5, 6, 7, 8, 9, 10],
+  "tile_size_pixels_10m": 256,
+  "notes": "Use STAC manifests first. Download pixels only after choosing sampling/composite strategy; full Sentinel-2 2020 for Mexico can be very large."
+}

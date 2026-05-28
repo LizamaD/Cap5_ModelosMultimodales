@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local credentials and environment files. Do not commit secrets.
+.secrets/
+.env
+.env.*
+
+# Large local imagery outputs.
+data/
+data/sentinel2/raw/assets/
+data/sentinel2/processed/chips/
+data/sentinel2/processed/composites/

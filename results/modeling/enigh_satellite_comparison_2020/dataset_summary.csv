@@ -1,0 +1,9 @@
+metric,value
+municipios_con_target,2466
+threshold_pobreza_pct,50.0
+positive_rate,0.6889699918896999
+enigh_features,72
+satellite_features,60
+train_municipios,1942
+test_municipios,524
+test_entities,"Ciudad de México, Durango, Michoacán de Ocampo, Nayarit, Sinaloa, Veracruz de Ignacio de la Llave, Yucatán"

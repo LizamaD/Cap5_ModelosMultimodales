@@ -1,0 +1,50 @@
+Create a polished Spanish infographic summarizing a research repository.
+
+Title:
+Experimento multimodal de pobreza en México, 2020
+
+Subtitle:
+ENIGH no monetaria + CONEVAL pobreza + sensores remotos municipales
+
+Visual style:
+Clean academic data-science infographic, warm off-white background, subtle map/grid texture, dark navy header, teal/orange/plum section colors, modern sans-serif typography, high readability, no watermark.
+
+Layout:
+Horizontal pipeline with three cards connected by arrows:
+
+1. Datos de entrada
+- ENIGH 2020: persona, hogar y vivienda sin variables monetarias
+- CONEVAL: solo la etiqueta oficial pobreza
+- Satélite: WorldCover y luces nocturnas VIIRS por municipio
+
+2. Cruce limpio
+- Unión persona-persona con folioviv, foliohog y numren
+- Variables satelitales pegadas por cvegeo municipal
+- Target binario: target_pobreza
+
+3. Modelado
+- Split por hogar para evitar fuga entre train y test
+- Modelos: logit, random forest y XGBoost
+- Comparación: ENIGH vs ENIGH + satélite
+
+Results section titled:
+Qué encontramos
+
+Metric tiles:
+- 315,594 personas
+- 89,001 hogares
+- 1,090 municipios ENIGH
+- 0.8698 ROC AUC mejor modelo
+- +0.0033 ganancia AUC con satélite
+
+Bottom insights:
+Lectura principal:
+La señal dominante viene de ENIGH no monetaria; el satélite aporta contexto municipal y mejora de forma moderada pero consistente en XGBoost.
+
+Producto del repo:
+Base lista para clasificación, notebooks didácticos, métricas, predicciones, importancia de variables y figuras reproducibles.
+
+Footer:
+Pipeline reproducible: data/features → src/features → src/models → notebooks → results/figures + results/modeling
+
+Use a small satellite icon or minimal remote-sensing motif, but keep the infographic professional and readable. Ensure all Spanish text is spelled correctly and does not overlap.

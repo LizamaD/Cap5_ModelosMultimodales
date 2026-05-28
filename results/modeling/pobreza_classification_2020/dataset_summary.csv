@@ -1,0 +1,7 @@
+metric,value
+municipios_con_target,2466.0
+n_features,61.0
+threshold_pobreza_pct,50.0
+positive_rate,0.6889699918896999
+pobreza_pct_mean,62.00182481751825
+pobreza_pct_median,62.7

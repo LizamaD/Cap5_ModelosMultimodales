@@ -1,0 +1,12 @@
+# Optional dependencies for the next phase: pixel extraction, compositing and chips.
+# The current STAC manifest scripts only require requests, pandas, pyarrow and numpy.
+rasterio
+geopandas
+shapely
+pyproj
+xarray
+rioxarray
+odc-stac
+pystac-client
+planetary-computer
+earthengine-api

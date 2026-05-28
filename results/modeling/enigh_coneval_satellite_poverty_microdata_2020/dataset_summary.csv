@@ -1,0 +1,13 @@
+metric,value
+personas_total,315594.0
+hogares_total,89001.0
+municipios_total,1090.0
+personas_train,252226.0
+personas_test,63368.0
+hogares_train,71159.0
+hogares_test,17842.0
+tasa_pobreza_total_ponderada,0.4391135477840541
+tasa_pobreza_train_ponderada,0.43683320715257556
+tasa_pobreza_test_ponderada,0.4482345183686423
+variables_enigh,76.0
+variables_satelitales,60.0
